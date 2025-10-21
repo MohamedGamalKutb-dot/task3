@@ -1,0 +1,87 @@
+/* sm */
+@media screen  and (min-width: 567px) {
+
+    .sm-25{
+        width: 25%;
+    }
+    .sm-33{
+        width: 33.3333%;
+    }
+    .sm-50{
+        width: 50%;
+    }
+    .sm-100{
+        width: 100%;
+    }
+
+}
+/* md */
+@media screen  and (min-width: 768px) {
+
+    .md-25{
+        width: 25%;
+    }
+    .md-33{
+        width: 33.3333%;
+    }
+    .md-50{
+        width: 50%;
+    }
+    .md-100{
+        width: 100%;
+    }
+
+}
+
+/* lg */
+@media screen  and (min-width: 960px) {
+
+    .lg-25{
+        width: 25%;
+    }
+    .lg-33{
+        width: 33.3333%;
+    }
+    .lg-50{
+        width: 45%;
+    }
+    .lg-100{
+        width: 100%;
+    }
+
+}
+/* xl */
+@media screen  and (min-width: 12000px) {
+
+    .xl-25{
+        width: 25%;
+    }
+    .xl-33{
+        width: 33.3333%;
+    }
+    .xl-50{
+        width: 45%;
+    }
+    .xl-100{
+        width: 100%;
+    }
+
+}
+/* xxl */
+@media screen  and (min-width: 14000px) {
+
+    .xxl-25{
+        width: 25%;
+    }
+    .xxl-33{
+        width: 33.3333%;
+    }
+    .xxl-50{
+        width: 45%;
+    }
+    .xxl-100{
+        width: 100%;
+    }
+
+}
+

@@ -1,0 +1,589 @@
+*,
+::after,
+::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+div img {
+  width: 100%;
+  display: block;
+}
+.contaner {
+  width: 80%;
+  margin: auto;
+}
+.float-left {
+  float: left;
+}
+.float-right {
+  float: right;
+}
+.clear {
+  clear: both;
+}
+/* title bar 1 */
+.title-bar {
+  background-color: #f5f3ff;
+  font-size: 20px;
+  position: fixed;
+  width: 100%;
+  height: 80px;
+  margin-top: -150px;
+  z-index: 100;
+}
+.link-title {
+  width: 50%;
+  margin-top: 20px;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.link-title ul li {
+  margin-right: 20px;
+}
+.icon-bar {
+  background-color: #8e51ff;
+  color: white;
+  width: 40px;
+  height: 30px;
+  padding-top: 3px;
+  border-radius: 20%;
+  margin: auto;
+}
+.text-title h3 {
+  margin-top: 20px;
+}
+.icon-bar {
+  margin-top: 20px;
+  margin-right: 10px;
+}
+.li-home {
+  color: #7f22fe;
+}
+.li-specifications {
+  color: #333333;
+}
+.li-specifications:hover {
+  color: #7f22fe;
+  background-color: aqua;
+}
+/* title bar 1 */
+/* section 1 DJI-Mavic-4-Pro */
+.DJI-Mavic-4-Pro {
+  width: 100%;
+  margin-top: 150px;
+}
+.img-tybe {
+  background-color: #e1e3e7;
+  font-size: 15px;
+  width: 45%;
+  padding: 15px;
+  border: 20px;
+  border-color: #333333;
+  border-radius: 5%;
+  position: relative;
+  z-index: 1;
+}
+.imgs {
+  border-radius: 5%;
+  z-index: 2;
+}
+.discound {
+  background-color: #8e51ff;
+  color: #ffffff;
+  width: auto;
+  padding: 5px 20px;
+  margin-left: 20px;
+  border-radius: 15px;
+  top: 30;
+  left: 25;
+  position: absolute;
+  padding: 5px;
+  z-index: 3;
+}
+.title-pro {
+  width: 45%;
+  margin-left: 45px;
+}
+.colom-title {
+  background-color: #a684ff;
+  color: white;
+  width: auto;
+  padding: 5px 10px;
+  margin-left: 20px;
+  border-radius: 15px;
+}
+.tag-pag {
+  font-size: 30px;
+  margin-left: 20px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+.tag-pag span {
+  color: #7f22fe;
+}
+.title-pro p {
+  color: #333333;
+  font-size: 20px;
+  margin-left: 20px;
+  padding-bottom: 30px;
+}
+.praice {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.praice p {
+  margin-top: 10px;
+}
+.new-praice {
+  color: #333333;
+  margin-left: 20px;
+}
+.end-praice {
+  color: #333333;
+  margin-left: 20px;
+  margin-top: 8;
+  text-decoration-line: line-through;
+}
+.discound-praice {
+  background-color: #ffe2e2;
+  color: #e7000b;
+  margin-left: 20px;
+  width: auto;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-top: 8;
+}
+.button {
+  width: 80%;
+  margin: auto;
+}
+.button-one button {
+  width: 100%;
+  height: 50px;
+  margin-top: 10px;
+  border-radius: 30px;
+  font-size: 20px;
+  color: white;
+  background-color: #7f22fe;
+}
+.button-one button:hover {
+  width: 110%;
+  height: 55px;
+}
+.button-tow button {
+  width: 100%;
+  height: 50px;
+  margin-top: 10px;
+  border-radius: 30px;
+  font-size: 20px;
+  border-color: #333333;
+}
+.button-tow button:hover {
+  width: 110%;
+  height: 55px;
+}
+/* section 1 DJI-Mavic-4-Pro */
+
+/* section 2 How We Compare */
+.How-We-Compare {
+  background-color: #f7f5ff;
+  padding-bottom: 100px;
+}
+.title-three h2 {
+  margin-top: 100px;
+  padding-top: 100px;
+  font-size: 40px;
+  text-align: center;
+}
+.title-three p {
+  margin-top: 10px;
+  margin-bottom: 50px;
+  font-size: 20px;
+  text-align: center;
+}
+.title-three h2 span {
+  color: #7f22fe;
+}
+.table-form {
+  background-color: #ffffff;
+  padding: 32px;
+  border: 1.6px;
+  border-color: #333333;
+  border-radius: 20px;
+  margin-bottom: 100px;
+}
+.table {
+  width: 100%;
+  border-bottom: 2px;
+}
+.feater {
+  width: 20%;
+  text-align: left;
+  font-size: 20px;
+  padding: 32px;
+}
+.our {
+  width: 20%;
+  background-color: #ede9fe;
+  color: #7008e7;
+  border-radius: 10px;
+  padding: 32px;
+  text-align: center;
+  font-size: 17px;
+}
+.a {
+  width: 20%;
+  text-align: center;
+  font-size: 20px;
+  padding: 32px;
+}
+.b {
+  width: 20%;
+  text-align: center;
+  font-size: 20px;
+  padding: 32px;
+}
+.c {
+  width: 20%;
+  text-align: center;
+  font-size: 20px;
+  padding: 32px;
+}
+.pragrap p {
+  margin-top: 10px;
+  color: #707887;
+}
+.pp {
+  margin-top: 10px;
+  color: #8e51ff;
+}
+.text-font {
+  width: 20%;
+  text-align: left;
+  font-size: 15px;
+  padding: 32px;
+  cvolor: #333333;
+}
+.text-font-tow {
+  width: 20%;
+  text-align: center;
+  font-size: 15px;
+  padding: 32px;
+  color: #333333;
+}
+.font-p p {
+  color: white;
+  width: fit-content;
+  height: 30px;
+  padding: 10px;
+  background-color: #7f22fe;
+  border-radius: 10px;
+  text-align: center;
+  margin: auto;
+}
+.tow-font {
+  color: #f54a00;
+  width: 20%;
+  text-align: center;
+  font-size: 15px;
+  padding: 32px;
+}
+.wenner {
+  margin-top: 100px;
+  margin: auto;
+  padding: 20px;
+  font-size: 17px;
+  width: 30%;
+  height: 70px;
+  background-color: white;
+  color: #00c951;
+  border-radius: 15px;
+}
+.lodo-winner {
+  width: 10%;
+}
+
+/* section 2 How We Compare */
+
+/* section 3 Rating & Reviews*/
+.rating-title {
+  width: 100%;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  font-size: 25px;
+  text-align: center;
+  
+}
+
+.rating-title h2 span {
+  color: #7f22fe;
+}
+.cards{
+    width: 60%;
+    border: 3px solid #E5E7EB;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.img-cards img {
+  width: 70px;
+  height: 70px;
+  margin-right: 10px;
+  border-radius: 50%;
+  border: 3px solid #5D0EC4;
+}
+
+.text-right h4{
+    width: auto;
+    padding: 3px 5px;
+    border-radius: 10px;
+    background-color: #EDE9FE;
+    color: #5D0EC4;
+}
+.text-right p{
+    text-align: right;
+}
+
+.pragrap{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: #333333;
+    font-size: 20px;
+}
+.contant{
+    width: 90%;
+}
+.button-card{
+    width: 60%;
+     text-align: center;
+     font-size: 20px
+}
+.button-card button{
+    width: 220px;
+    height: 50px;
+    border-radius: 40PX;
+    border:  3px solid #7f22fe ;
+    color: white;
+    background-color: #7f22fe;
+    margin-bottom: 100px;
+    font-size: 15px
+}
+.button-card button:hover{
+    
+    color:  #7f22fe;
+    background-color: white;
+}
+.constant-card{
+    width: 35%;
+    border: 3px solid #E5E7EB;
+    padding: 20px;
+    border-radius: 15px;
+   
+}
+
+.constant-title{
+    width: 80%;
+    text-align: center;
+    font-size: 25px;
+    margin: auto;
+    padding-bottom: 30px;
+}
+.constant-title h2{
+    font-size: 50px;
+}
+.big-vary-card{
+
+}
+.rate-card{
+    width: 80%;
+    margin: auto;
+    padding-bottom: 20px;
+}
+.total-rate{
+    width: 250px;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #E5E7EB;
+}
+.rating-rate-one{
+     width: 78%;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #F0B100;
+}
+.rating-rate-two{
+     width: 15%;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #F0B100;
+}
+.rating-rate-theree{
+     width: 5%;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #F0B100;
+}
+.rating-rate-fwre{
+     width: 1.5%;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #F0B100;
+}
+.rating-rate-five{
+     width: 0.5%;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #F0B100;
+    margin-bottom: 30px;
+}
+.rate{
+    margin-bottom: 30px;
+}
+.rang{
+    margin-top: 20px;
+    text-align: center;
+}
+/* section 3 Rating & Reviews*/
+
+/* section 4 Related Products*/
+.Related-Products{
+  background-color: #F7F5FF;
+}
+   .par-related{
+    font-size: 30px;
+    text-align: center;
+    padding:  100px 0px;
+   }
+   .par-related span{
+    color: #5D0EC4;
+   }
+   .buy-card{
+    background-color: white;
+    width: 270px;
+    height: 490;
+    border-radius: 15px;
+    border: 3px solid #333333;
+    margin-right: 30px;
+   }
+   .buy-card:hover .buy-img img{
+     width: 110%;
+   }
+   .detals-card{
+    width: 80%;
+    margin: auto;
+   }
+   .buy-img{
+    position: relative;
+   }
+   .buy-img img{
+    border-radius: 15px;
+   }
+   .p-img{
+    background-color: #00BBA7;
+    color: white;
+    position: absolute;
+    z-index: 1;
+    top: 15px;
+    left: 15px;
+    padding: 5px 7px;
+    border-radius: 15px;
+   }
+   .name-card{
+    font-size: 17px;
+   }
+   .name-card h3{
+    margin: 30px 0px;
+   }
+   .salary{
+    font-size: 30px;
+    margin: 40px 0;
+   }
+   .button-img{
+    background-color: #5D0EC4;
+    color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    border: 0 solid;
+   }
+   .b-card{
+    background-color: white;
+    color: #5D0EC4;
+    width: 23%;
+    
+    font-size: 20px;
+    border-radius: 60px;
+    border: 3px solid #5D0EC4;
+    margin: 100px 500px 100px ;
+   }
+   .b-card:hover{
+    background-color: #5D0EC4;
+    color: white;
+   }
+/* section 4 Related Products*/
+
+/* section 5 */
+.final{
+  padding-top: 50px;
+  background-color: #101828;
+}
+ .paleta{
+  width: 25%;
+  color: white;
+  font-size: 20px;
+  padding-bottom: 50px;
+ }
+ .ma-bottom{
+  margin-bottom: 30px;
+ }
+ .ma-right{
+  margin-right: 10px;
+ }
+ .h-i{
+  background-color: #7008e7;
+  color: white;
+ }
+ 
+ .icon-app-one:hover{
+  background-color: blue;
+ }
+ .icon-app-two:hover{
+  background-color: #1DA1F2;
+ }
+ .icon-app-insta:hover{
+  background-color: #E4405F;
+ }
+ .icon-app-you:hover{
+  background-color: red;
+ }
+.color-ul{
+  color: #99A1AF;
+}
+.color-li:hover{
+  color: white;
+}
+.border{
+  border-bottom: 2px solid  #99A1AF;
+}
+.finsh{
+  padding-top:30px ;
+  padding-bottom: 30px;
+  color: white;
+}
+.f-img{
+  padding: 5px;
+  margin-left: 20px;
+  width: 80px;
+  height: 30px;
+  border-radius: 15px;
+  background-color: white;
+}
+/* section 5*/
+
+
